@@ -7,8 +7,8 @@ mixed precision), TensorRT, and LLM serving with vLLM**.
 - 🎓 MS Computer Science & Engineering (High-Performance Computer Systems), Chalmers University of Technology
 - 🚗 Previously: Software Engineer at **Volvo Cars** (fleet-wide multi-sensor logging, NVIDIA Drive AGX Orin) and **KPIT Technologies** (AUTOSAR, ADAS ECUs)
 - 🏁 Chalmers Formula Student Driverless: built YOLO cone detection with Kalman filter tracking for real-time track perception.
-                                        - Designed the autonomous system node PCB (STM32F4, CAN) through 3 iterations, with FSG-compliant safety circuits, bench testing and in-car testing.
-                                        - Wrote C++ firmware for the autonomous system state machine and emergency brake (EBS) monitoring, with OTA flashing, and brought up the steering motor driver over CANopen.
+- Designed the autonomous system node PCB (STM32F4, CAN) through 3 iterations, with FSG-compliant safety circuits, bench testing and in-car testing.
+- Wrote C++ firmware for the autonomous system state machine and emergency brake (EBS) monitoring, with OTA flashing, and brought up the steering motor driver over CANopen.
 
 ### Selected work
 
